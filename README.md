@@ -1,2 +1,2 @@
-# Campus-Spark
+# Campus
 Innovative Workshops and Events
